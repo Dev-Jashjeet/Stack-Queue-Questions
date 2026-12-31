@@ -53,7 +53,7 @@ int main(void) {
         printf("Enter your choice");
         scanf("%d", &choice);
         switch(choice) {
-            case 1: 
+            case 1:  
                     printf("\nEnter the number to enter");
                     scanf("%d", &num);
                     pushStack(stack,num);
