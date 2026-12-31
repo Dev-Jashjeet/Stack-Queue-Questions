@@ -13,7 +13,7 @@ void insertQueue(int Queue[], int num) {
     Queue[rear] = num;
     if(front == -1) {
         front++;
-    }
+    } 
     return;
 }
 
