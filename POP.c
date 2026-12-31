@@ -3,7 +3,7 @@
 # include <stdio.h>
 # include <stdlib.h>
 # define SIZE 5 // Size of Stack
-int top = -1; // Global variable
+int top = -1;
 
 void pushStack(int stack[], int num) {
     if(top == SIZE-1) {
